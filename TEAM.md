@@ -43,9 +43,17 @@
 
 ### VuGiaLinh-2A202603677
 
-- **Công việc đã làm và phần bài phụ trách:** phụ trách Bài 2 · Pitch + RACI. [Linh điền việc đã làm]
-- **Bằng chứng đóng góp:** [Linh điền tên file hoặc link commit]
-- **Điều đã học hoặc cách áp dụng vào dự án:** [Linh điền]
+- **Công việc đã làm và phần bài phụ trách:** phụ trách Bài 2 · Pitch + RACI. Ngày 11/12, Linh làm bản riêng đủ 4 bài trên dự án của nhóm trong repo cá nhân. Ở Bài 2, Linh:
+  - Viết pitch cho TA trưởng, có hạn quyết định 18/12.
+  - Chọn phản biện về khối lượng duyệt ("Duyệt hết thì tôi thêm việc, có đáng không?"). Câu trả lời là đo thời gian duyệt ở lab đầu và dừng thử nếu tốn hơn thời gian xử lý bài nộp sai.
+  - Lập RACI 5 dòng gắn tên từng thành viên.
+  - Viết pitch 3 câu cho phụ trách dữ liệu / IT.
+- **Bằng chứng đóng góp:**
+  - [Repo cá nhân của Linh](https://github.com/vugialinh905-wq/K5-L3-Track1-DAY25-2A202603677-VuGiaLinh-Team-Stakeholder-Management).
+  - Commit [6d76dce](https://github.com/vugialinh905-wq/K5-L3-Track1-DAY25-2A202603677-VuGiaLinh-Team-Stakeholder-Management/commit/6d76dce) và [a239cce](https://github.com/vugialinh905-wq/K5-L3-Track1-DAY25-2A202603677-VuGiaLinh-Team-Stakeholder-Management/commit/a239cce): 4 bài và pitch cá nhân.
+  - Commit [f71ce51](https://github.com/vugialinh905-wq/K5-L3-Track1-DAY25-2A202603677-VuGiaLinh-Team-Stakeholder-Management/commit/f71ce51): TEAM.md.
+  - Pitch 3 câu chép vào [phiếu nháp của nhóm](report/working/02-pitch-ca-nhan.md).
+- **Điều đã học hoặc cách áp dụng vào dự án:** [Linh tự viết]
 
 ### NguyenHuyTan-2A202603925
 
