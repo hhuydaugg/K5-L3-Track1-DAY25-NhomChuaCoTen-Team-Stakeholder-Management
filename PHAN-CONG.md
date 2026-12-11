@@ -9,7 +9,7 @@
 | Thành viên | Bài phụ trách | File | Hiện trạng |
 | --- | --- | --- | --- |
 | Nguyễn Hoàng Huy (trưởng nhóm) | Bài 1 · Stakeholder | [01-stakeholder.md](report/team/01-stakeholder.md) | Đã chốt |
-| Vũ Gia Linh | Bài 2 · Pitch + RACI | [02-pitch-raci.md](report/team/02-pitch-raci.md) | Dùng bản Linh đã làm trong [repo cá nhân](https://github.com/vugialinh905-wq/K5-L3-Track1-DAY25-2A202603677-VuGiaLinh-Team-Stakeholder-Management) |
+| Vũ Gia Linh | Bài 2 · Pitch + RACI | [02-pitch-raci.md](report/team/02-pitch-raci.md) | Đã chốt: Linh rà và push thẳng vào repo nhóm (commit [0671330](https://github.com/hhuydaugg/K5-L3-Track1-DAY25-NhomChuaCoTen-Team-Stakeholder-Management/commit/0671330)) |
 | Nguyễn Huy Tấn | Bài 3 · Thiết kế AI team | [03-ai-team.md](report/team/03-ai-team.md) | Có bản nháp; Tấn rà, sửa và chịu trách nhiệm bản cuối |
 | Nguyễn Huy Tấn | Bài 4 · Team Health & Growth Plan | [04-team-health-growth.md](report/team/04-team-health-growth.md) | Có bản nháp; Tấn rà, sửa và chịu trách nhiệm bản cuối |
 
@@ -29,7 +29,7 @@
 
 **Tấn:**
 
-- **Bài 3:** sửa cột Trách nhiệm cho khớp RACI của Linh. Trong RACI, dòng tạm dừng có Huy là R và A, còn bản nháp đang ghi AI Engineer là R.
+- **Bài 3:** sửa cho khớp RACI ở Bài 2. RACI ghi Huy tạm giữ vai AI Engineer và là R, A ở dòng tạm dừng. Bản nháp Bài 3 đang ghi "nhóm giao một người tạm giữ" và "AI Engineer là R ở dòng tạm dừng".
 - **Bài 4:** gom điểm của 3 người, tính trung bình và khoảng thấp–cao, ghi chỗ lệch nhiều nhất. Sau đó chốt kế hoạch 30 ngày.
 - **Pitch 3 câu:** viết cho một stakeholder khác TA trưởng, ghi vào [phiếu pitch](report/working/02-pitch-ca-nhan.md).
 - **TEAM.md:** điền mục đóng góp của mình.
