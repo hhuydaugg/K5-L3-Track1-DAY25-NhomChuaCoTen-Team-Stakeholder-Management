@@ -1,17 +1,10 @@
 # Bài 1 · Sơ đồ stakeholder và chiến lược
 
-**Dự án:** AI kiểm repo bài lab trước khi nộp.
+**Dự án:** AI kiểm repo bài lab trước khi nộp. AI chỉ ra file thiếu hoặc sai tên và đánh dấu chỗ không chắc; không sửa repo, không nộp link.
 
-- AI đối chiếu tên repo và các file với yêu cầu nộp bài.
-- AI chỉ ra file thiếu hoặc sai tên, và đánh dấu chỗ không chắc.
-- AI không sửa repo và không nộp link.
+**Bối cảnh:** chạy thử ở một lớp Track 1, TA duyệt mọi kết luận trước khi học viên thấy (Mức 0).
 
-**Bối cảnh giả định:** chạy thử cho một lớp Track 1 ở Mức 0, nghĩa là TA duyệt mọi kết luận trước khi học viên thấy.
-
-**Nguồn thái độ:**
-
-- "Đã gặp" là thái độ lấy từ phỏng vấn ngày 17 và 3 phiên thử ngày 19.
-- Các thái độ khác là dự đoán, cần xác minh bằng một buổi gặp.
+"Đã gặp" là thái độ lấy từ phỏng vấn ngày 17 và 3 phiên thử ngày 19. Các thái độ khác là dự đoán, cần xác minh bằng một buổi gặp.
 
 ## Ma trận ảnh hưởng – quan tâm
 
@@ -31,7 +24,7 @@
 
 | Người / vai trò | Nhóm · thái độ | Được / mất | Mối lo | Hành động tiếp theo | Khi nào |
 | --- | --- | --- | --- | --- | --- |
-| TA trưởng lớp thử | Quản lý chặt · **Thận trọng 1** (dự đoán) | Được: ít đơn xin nộp lại. Mất: thêm giờ duyệt ở Mức 0, bị khiếu nại "AI bảo Đạt" | Chịu trách nhiệm khi AI báo Đạt sai | Mời TA định nghĩa "đúng format" cho 2 lab đầu, ghi đáp án 20 repo đầu của bộ đề, xem thẻ đối chiếu trước khi chạy | Tuần này |
+| TA trưởng lớp thử | Quản lý chặt · **Thận trọng 1** (dự đoán) | Được: ít đơn xin nộp lại. Mất: thêm giờ duyệt ở Mức 0, bị khiếu nại "AI bảo Đạt" | Chịu trách nhiệm khi AI báo Đạt sai; thêm việc duyệt | Mời TA định nghĩa "đúng format" cho 2 lab đầu, ghi đáp án 20 repo đầu của bộ đề, xem thẻ đối chiếu trước khi chạy. Trình pitch ở [Bài 2](02-pitch-raci.md) | Trước 18/12, hạn quyết định ở Bài 2 |
 | IT và phụ trách dữ liệu | Giữ hài lòng · **Thận trọng 2**, có thể chặn (dự đoán) | Được: gần như không có. Mất: chịu trách nhiệm nếu lộ dữ liệu | Tên repo có họ tên và MSSV; repo có thể lộ khóa API | Gửi 1 trang luồng dữ liệu (chỉ đọc repo công khai, không lưu nội dung file, ghi nhật ký từng lần kiểm) và xin lịch duyệt | Trước khi mở lớp thử |
 | Học viên lớp thử | Quản lý chặt · **Champion 1**, ủng hộ (đã gặp: cả 3 tester chọn phương án AI tự kiểm) | Được: khỏi tự dò (P01 mất 2–3 phút mỗi lần, P02 khoảng 2 tiếng mỗi lab), tránh 0 điểm. Mất: tin AI báo Đạt mà vẫn nộp sai | Bị 0 điểm vì sai format. Rủi ro: tin AI quá mức, vì 2 trên 3 tester để lọt file sai tên | Trong buổi hướng dẫn, cài 1 file sai tên để học viên tự thấy phải đối chiếu chỗ AI đánh dấu không chắc | Buổi đầu lớp thử |
 | Ban điều phối chương trình | Giữ hài lòng · **Champion 2**, ủng hộ (dự đoán) | Được: ít đơn nộp lại, ít khiếu nại điểm. Mất: uy tín nếu học viên mất điểm vì công cụ của chương trình | Khiếu nại điểm và uy tín | Báo cáo 1 trang sau mỗi lab: số bài phải xin nộp lại, số kết luận TA phải sửa | Sau mỗi lab |

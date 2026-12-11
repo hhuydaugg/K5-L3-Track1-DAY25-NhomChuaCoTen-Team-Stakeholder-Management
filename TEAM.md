@@ -1,6 +1,6 @@
 # Thông tin nhóm
 
-> Repo nhóm, fork từ repo đề. Hiện mới có phần của Nguyễn Hoàng Huy; phần của Linh và Tấn được bổ sung khi tổng hợp.
+> Repo nhóm, fork từ repo đề. Ai làm bài nào và còn việc gì: xem [PHAN-CONG.md](PHAN-CONG.md).
 
 - **Tên nhóm:** Nhóm Chưa Có Tên.
 - **Trưởng nhóm và tài khoản GitHub:** Nguyễn Hoàng Huy · hhuydaugg (tài khoản giữ fork).
@@ -13,26 +13,25 @@
 
 | STT | Họ và tên | MSSV | Vai trò | Phân công |
 | ---: | --- | --- | --- | --- |
-| 1 | Nguyễn Hoàng Huy | 2A202603410 | Trưởng nhóm (PM kiêm frontend trong dự án) | Phụ trách Bài 1 · Stakeholder và Bài 3 · Thiết kế AI team. Trưởng nhóm: tạo fork, gộp bài, giữ TEAM.md, push commit cuối. Soạn nháp ban đầu cho cả 4 bài; pitch 3 câu và điểm Team Health cá nhân |
-| 2 | Vũ Gia Linh | 2A202603677 | Thành viên (dữ liệu mẫu trong dự án) | Phụ trách Bài 2 · Pitch + RACI: rà nháp, chốt mối lo, pitch chính, phản biện và RACI. Pitch 3 câu và điểm Team Health cá nhân |
-| 3 | Nguyễn Huy Tấn | 2A202603925 | Thành viên (kiểm thử, người dùng trong dự án) | Phụ trách Bài 4 · Team Health & Growth Plan: gom điểm 3 người, tính trung bình và thấp–cao, chốt chỗ lệch và kế hoạch 30 ngày. Pitch 3 câu và điểm Team Health cá nhân |
+| 1 | Nguyễn Hoàng Huy | 2A202603410 | Trưởng nhóm (PM kiêm frontend trong dự án) | Phụ trách Bài 1 · Stakeholder. Trưởng nhóm: tạo fork, gộp bài, giữ TEAM.md và PHAN-CONG.md, push commit cuối. Soạn nháp ban đầu cho Bài 3 và Bài 4; pitch 3 câu và điểm Team Health cá nhân |
+| 2 | Vũ Gia Linh | 2A202603677 | Thành viên (dữ liệu mẫu trong dự án) | Phụ trách Bài 2 · Pitch + RACI: bài nhóm dùng bản Linh làm trong repo cá nhân. Pitch 3 câu và điểm Team Health cá nhân |
+| 3 | Nguyễn Huy Tấn | 2A202603925 | Thành viên (kiểm thử, người dùng trong dự án) | Phụ trách Bài 3 · Thiết kế AI team và Bài 4 · Team Health & Growth Plan: rà, sửa và chốt bản nháp; gom điểm 3 người, tính trung bình và thấp–cao, chốt kế hoạch 30 ngày. Pitch 3 câu và điểm Team Health cá nhân |
 
 ## Sử dụng AI
 
 | Công cụ | Dùng vào việc gì | Đã kiểm tra thế nào |
 | --- | --- | --- |
 | Claude (Claude Code) | Đọc slide Day 25 trên LMS và repo đề. Chép số liệu từ repo nhóm ngày 17, 19, 23. Soạn nháp 4 bài, pitch 3 câu và điểm Team Health kèm căn cứ | Mỗi con số được đối chiếu với file nguồn ở repo ngày 17, 19, 23; git log repo ngày 19 xác nhận commit cuối là 3/12. Thái độ của stakeholder chưa gặp đều ghi "dự đoán". RACI được soát bằng script: mỗi dòng đúng một A, có R. Huy đọc lại và sửa: [điền] |
+| Claude (Linh dùng) | Soạn nháp bản riêng 4 bài và pitch cá nhân của Linh; bài nhóm dùng Bài 2 của Linh (theo TEAM.md trong repo của Linh) | [Linh ghi cách đã kiểm tra] |
 
 ## INDIVIDUAL · Đóng góp cá nhân
 
 ### NguyenHoangHuy-2A202603410
 
-- **Công việc đã làm và phần bài phụ trách:** phụ trách Bài 1 và Bài 3, làm trưởng nhóm. Đã soạn nháp đủ 4 bài trên dự án của nhóm, gồm:
-  - Bài 1: 7 stakeholder.
-  - Bài 2: pitch cho TA trưởng và RACI.
-  - Bài 3: sơ đồ team.
-  - Bài 4: điểm và kế hoạch 30 ngày.
-  - Phần nhóm là nháp để cả nhóm chốt.
+- **Công việc đã làm và phần bài phụ trách:** phụ trách Bài 1 và làm trưởng nhóm.
+  - Bài 1: 7 stakeholder, ma trận bốn nhóm, chiến lược cho 6 người. Mốc hành động với TA trưởng khớp hạn quyết định 18/12 trong Bài 2 của Linh.
+  - Trưởng nhóm: tạo fork, gộp Bài 2 của Linh vào repo nhóm, lập [PHAN-CONG.md](PHAN-CONG.md).
+  - Soạn bản nháp đầu cho Bài 3 và Bài 4 để Tấn rà và chốt.
 - **Bằng chứng đóng góp:**
   - [report/team/](report/team/)
   - [Pitch cá nhân](report/working/02-pitch-ca-nhan.md)
@@ -43,7 +42,7 @@
 
 ### VuGiaLinh-2A202603677
 
-- **Công việc đã làm và phần bài phụ trách:** phụ trách Bài 2 · Pitch + RACI. Ngày 11/12, Linh làm bản riêng đủ 4 bài trên dự án của nhóm trong repo cá nhân. Ở Bài 2, Linh:
+- **Công việc đã làm và phần bài phụ trách:** phụ trách Bài 2 · Pitch + RACI; [Bài 2 của nhóm](report/team/02-pitch-raci.md) là bản của Linh. Ngày 11/12, Linh làm bản riêng đủ 4 bài trên dự án của nhóm trong repo cá nhân. Ở Bài 2, Linh:
   - Viết pitch cho TA trưởng, có hạn quyết định 18/12.
   - Chọn phản biện về khối lượng duyệt ("Duyệt hết thì tôi thêm việc, có đáng không?"). Câu trả lời là đo thời gian duyệt ở lab đầu và dừng thử nếu tốn hơn thời gian xử lý bài nộp sai.
   - Lập RACI 5 dòng gắn tên từng thành viên.
@@ -57,6 +56,6 @@
 
 ### NguyenHuyTan-2A202603925
 
-- **Công việc đã làm và phần bài phụ trách:** phụ trách Bài 4 · Team Health & Growth Plan. [Tấn điền việc đã làm]
+- **Công việc đã làm và phần bài phụ trách:** phụ trách Bài 3 · Thiết kế AI team và Bài 4 · Team Health & Growth Plan. [Tấn điền việc đã làm]
 - **Bằng chứng đóng góp:** [Tấn điền tên file hoặc link commit]
 - **Điều đã học hoặc cách áp dụng vào dự án:** [Tấn điền]
