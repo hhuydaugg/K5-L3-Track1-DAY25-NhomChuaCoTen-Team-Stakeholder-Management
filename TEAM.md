@@ -1,31 +1,40 @@
 # Thông tin nhóm
 
-- Tên nhóm [điền]
-- Trưởng nhóm và tài khoản GitHub [điền]
-- Tên dự án, mô tả ngắn và giai đoạn hiện tại [điền]
-- Link repo chung của nhóm [điền]
+> Đây là bài cá nhân của Nguyễn Hoàng Huy, dùng làm đầu vào cho bài nhóm. Bài nhóm nộp ở fork của trưởng nhóm và sẽ có đủ thành viên.
+
+- **Tên nhóm:** Nhóm Chưa Có Tên.
+- **Trưởng nhóm và tài khoản GitHub:** chốt khi tổng hợp bài nhóm.
+- **Dự án:** AI kiểm repo bài lab trước khi nộp. AI đối chiếu tên repo và các file với yêu cầu nộp bài, chỉ ra file thiếu hoặc sai tên.
+  - **Giai đoạn:** MVP, đã có prototype thử với 3 người và lộ trình, chưa có AI chạy thật.
+  - **Bài trước của dự án:** [ngày 17](https://github.com/hhuydaugg/K5-Track1-Day17-NhomChuaCoTen) · [ngày 19](https://github.com/hhuydaugg/K5-Track1-Day19-NhomChuaCoTen) · [ngày 23](https://github.com/hhuydaugg/K5-Track1-Day23-2A202603410-NguyenHoangHuy-AI-Product-Roadmap).
+- **Link repo chung của nhóm:** điền khi trưởng nhóm tạo fork.
 
 ## Thành viên
 
 | STT | Họ và tên | MSSV | Vai trò | Phân công |
 | ---: | --- | --- | --- | --- |
-| 1 | [điền] | [điền] | Trưởng nhóm | [điền] |
-| 2 | [điền] | [điền] | [điền] | [điền] |
+| 1 | Nguyễn Hoàng Huy | 2A202603410 | Thành viên (PM kiêm frontend trong dự án) | Bản cá nhân đủ 4 bài; pitch 3 câu cho giảng viên ra đề; điểm Team Health cá nhân |
 
 ## Sử dụng AI
 
-Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng, ghi "Không dùng".
-
-| Công cụ | Dùng vào việc gì | Nhóm đã kiểm tra thế nào |
+| Công cụ | Dùng vào việc gì | Đã kiểm tra thế nào |
 | --- | --- | --- |
-| [điền] | [điền] | [điền] |
+| Claude (Claude Code) | Đọc slide Day 25 trên LMS và repo đề. Chép số liệu từ repo nhóm ngày 17, 19, 23. Soạn nháp 4 bài, pitch 3 câu và điểm Team Health kèm căn cứ | Mỗi con số được đối chiếu với file nguồn ở repo ngày 17, 19, 23; git log repo ngày 19 xác nhận commit cuối là 3/12. Thái độ của stakeholder chưa gặp đều ghi "dự đoán". RACI được soát bằng script: mỗi dòng đúng một A, có R. Huy đọc lại và sửa: [điền] |
 
 ## INDIVIDUAL · Đóng góp cá nhân
 
-Mỗi thành viên thêm một mục theo mẫu sau.
+### NguyenHoangHuy-2A202603410
 
-### HoVaTenKhongDau-MSSV
-
-- Công việc đã làm và phần bài phụ trách [điền]
-- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit [điền]
-- Điều đã học hoặc cách áp dụng vào dự án [điền]
+- **Công việc đã làm và phần bài phụ trách:** bản cá nhân đủ 4 bài trên dự án của nhóm, gồm:
+  - Bài 1: 7 stakeholder.
+  - Bài 2: pitch cho TA trưởng và RACI.
+  - Bài 3: sơ đồ team.
+  - Bài 4: điểm và kế hoạch 30 ngày.
+  - Phần nhóm là nháp để cả nhóm chốt.
+- **Bằng chứng đóng góp:**
+  - [report/team/](report/team/)
+  - [Pitch cá nhân](report/working/02-pitch-ca-nhan.md)
+  - [Điểm cá nhân](report/working/04-diem-ca-nhan.md)
+- **Điều đã học hoặc cách áp dụng vào dự án:**
+  - Người cần thuyết phục trước là TA trưởng, không phải ban điều phối. TA nhận hậu quả khi AI báo Đạt sai, và ban điều phối sẽ hỏi TA trước khi cho dùng rộng.
+  - Học viên ủng hộ AI không có nghĩa AI đã tốt: 2 trên 3 tester vẫn để lọt file sai tên.

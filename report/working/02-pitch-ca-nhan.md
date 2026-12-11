@@ -4,4 +4,4 @@ Trong 5 phút, mỗi thành viên viết pitch **3 câu** cho một stakeholder 
 
 | Thành viên | Stakeholder khác | Pitch 3 câu |
 | --- | --- | --- |
-| [điền] | [điền] | [điền] |
+| Nguyễn Hoàng Huy | Giảng viên ra đề lab | (1) Thầy/cô không phải đổi đề: nhóm soạn sẵn một file yêu cầu nộp bài cho mỗi lab từ README và trang LMS, thầy/cô chỉ duyệt. (2) Hướng dẫn nộp bài trên LMS và README có chỗ không khớp nhau (insight 3 ngày 17), học viên đoán sai thì nộp sai tên và phải xin nộp lại. (3) Nhóm cần thầy/cô duyệt file này trước khi mở lab và báo nhóm khi đổi yêu cầu nộp bài giữa chừng. |
