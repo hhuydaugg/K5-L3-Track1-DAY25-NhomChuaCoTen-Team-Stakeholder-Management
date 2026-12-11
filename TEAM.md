@@ -13,7 +13,9 @@
 
 | STT | Họ và tên | MSSV | Vai trò | Phân công |
 | ---: | --- | --- | --- | --- |
-| 1 | Nguyễn Hoàng Huy | 2A202603410 | Trưởng nhóm (PM kiêm frontend trong dự án) | Bản cá nhân đủ 4 bài; pitch 3 câu cho giảng viên ra đề; điểm Team Health cá nhân |
+| 1 | Nguyễn Hoàng Huy | 2A202603410 | Trưởng nhóm (PM kiêm frontend trong dự án) | Phụ trách Bài 1 · Stakeholder và Bài 3 · Thiết kế AI team. Trưởng nhóm: tạo fork, gộp bài, giữ TEAM.md, push commit cuối. Soạn nháp ban đầu cho cả 4 bài; pitch 3 câu và điểm Team Health cá nhân |
+| 2 | Vũ Gia Linh | 2A202603677 | Thành viên (dữ liệu mẫu trong dự án) | Phụ trách Bài 2 · Pitch + RACI: rà nháp, chốt mối lo, pitch chính, phản biện và RACI. Pitch 3 câu và điểm Team Health cá nhân |
+| 3 | Nguyễn Huy Tấn | 2A202603925 | Thành viên (kiểm thử, người dùng trong dự án) | Phụ trách Bài 4 · Team Health & Growth Plan: gom điểm 3 người, tính trung bình và thấp–cao, chốt chỗ lệch và kế hoạch 30 ngày. Pitch 3 câu và điểm Team Health cá nhân |
 
 ## Sử dụng AI
 
@@ -25,7 +27,7 @@
 
 ### NguyenHoangHuy-2A202603410
 
-- **Công việc đã làm và phần bài phụ trách:** bản cá nhân đủ 4 bài trên dự án của nhóm, gồm:
+- **Công việc đã làm và phần bài phụ trách:** phụ trách Bài 1 và Bài 3, làm trưởng nhóm. Đã soạn nháp đủ 4 bài trên dự án của nhóm, gồm:
   - Bài 1: 7 stakeholder.
   - Bài 2: pitch cho TA trưởng và RACI.
   - Bài 3: sơ đồ team.
@@ -38,3 +40,15 @@
 - **Điều đã học hoặc cách áp dụng vào dự án:**
   - Người cần thuyết phục trước là TA trưởng, không phải ban điều phối. TA nhận hậu quả khi AI báo Đạt sai, và ban điều phối sẽ hỏi TA trước khi cho dùng rộng.
   - Học viên ủng hộ AI không có nghĩa AI đã tốt: 2 trên 3 tester vẫn để lọt file sai tên.
+
+### VuGiaLinh-2A202603677
+
+- **Công việc đã làm và phần bài phụ trách:** phụ trách Bài 2 · Pitch + RACI. [Linh điền việc đã làm]
+- **Bằng chứng đóng góp:** [Linh điền tên file hoặc link commit]
+- **Điều đã học hoặc cách áp dụng vào dự án:** [Linh điền]
+
+### NguyenHuyTan-2A202603925
+
+- **Công việc đã làm và phần bài phụ trách:** phụ trách Bài 4 · Team Health & Growth Plan. [Tấn điền việc đã làm]
+- **Bằng chứng đóng góp:** [Tấn điền tên file hoặc link commit]
+- **Điều đã học hoặc cách áp dụng vào dự án:** [Tấn điền]
