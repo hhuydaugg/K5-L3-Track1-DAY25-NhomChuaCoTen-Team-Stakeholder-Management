@@ -1,19 +1,19 @@
 # Thông tin nhóm
 
-> Đây là bài cá nhân của Nguyễn Hoàng Huy, dùng làm đầu vào cho bài nhóm. Bài nhóm nộp ở fork của trưởng nhóm và sẽ có đủ thành viên.
+> Repo nhóm, fork từ repo đề. Hiện mới có phần của Nguyễn Hoàng Huy; phần của Linh và Tấn được bổ sung khi tổng hợp.
 
 - **Tên nhóm:** Nhóm Chưa Có Tên.
-- **Trưởng nhóm và tài khoản GitHub:** chốt khi tổng hợp bài nhóm.
+- **Trưởng nhóm và tài khoản GitHub:** Nguyễn Hoàng Huy · hhuydaugg (tài khoản giữ fork).
 - **Dự án:** AI kiểm repo bài lab trước khi nộp. AI đối chiếu tên repo và các file với yêu cầu nộp bài, chỉ ra file thiếu hoặc sai tên.
   - **Giai đoạn:** MVP, đã có prototype thử với 3 người và lộ trình, chưa có AI chạy thật.
   - **Bài trước của dự án:** [ngày 17](https://github.com/hhuydaugg/K5-Track1-Day17-NhomChuaCoTen) · [ngày 19](https://github.com/hhuydaugg/K5-Track1-Day19-NhomChuaCoTen) · [ngày 23](https://github.com/hhuydaugg/K5-Track1-Day23-2A202603410-NguyenHoangHuy-AI-Product-Roadmap).
-- **Link repo chung của nhóm:** điền khi trưởng nhóm tạo fork.
+- **Link repo chung của nhóm:** https://github.com/hhuydaugg/K5-L3-Track1-DAY25-NhomChuaCoTen-Team-Stakeholder-Management
 
 ## Thành viên
 
 | STT | Họ và tên | MSSV | Vai trò | Phân công |
 | ---: | --- | --- | --- | --- |
-| 1 | Nguyễn Hoàng Huy | 2A202603410 | Thành viên (PM kiêm frontend trong dự án) | Bản cá nhân đủ 4 bài; pitch 3 câu cho giảng viên ra đề; điểm Team Health cá nhân |
+| 1 | Nguyễn Hoàng Huy | 2A202603410 | Trưởng nhóm (PM kiêm frontend trong dự án) | Bản cá nhân đủ 4 bài; pitch 3 câu cho giảng viên ra đề; điểm Team Health cá nhân |
 
 ## Sử dụng AI
 

@@ -19,7 +19,7 @@
 
 | Thông tin | Nhóm điền |
 | --- | --- |
-| Tên nhóm | Nhóm Chưa Có Tên (repo này là bài cá nhân của Nguyễn Hoàng Huy, 2A202603410) |
+| Tên nhóm | Nhóm Chưa Có Tên |
 | Dự án và việc AI hỗ trợ | AI kiểm repo bài lab trước khi nộp: đối chiếu tên repo và các file với yêu cầu nộp bài, chỉ ra file thiếu hoặc sai tên, không sửa repo và không nộp thay |
 | Người dùng trực tiếp và người có quyền quyết định | Dùng: học viên nộp bài qua GitHub; TA trưởng duyệt kết luận ở Mức 0. Quyết định dùng chính thức: ban điều phối chương trình (giả định, chưa xác minh) |
 | Giai đoạn hiện tại | MVP: prototype đã thử với 3 học viên ([ngày 19](https://github.com/hhuydaugg/K5-Track1-Day19-NhomChuaCoTen)), có [lộ trình](https://github.com/hhuydaugg/K5-Track1-Day23-2A202603410-NguyenHoangHuy-AI-Product-Roadmap); chưa có AI chạy thật, chưa có bộ đề |
